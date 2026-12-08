@@ -49,5 +49,4 @@ Web/
 
 ## Contact
 
-- **Email:** pujag@gmail.com
-- **Phone:** +977-9800000000
+- **Email:** pujagdallakoti@gmail.com
